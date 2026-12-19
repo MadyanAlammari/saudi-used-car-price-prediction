@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+catboost_info/
+raw_data/
+source_dataset.zip

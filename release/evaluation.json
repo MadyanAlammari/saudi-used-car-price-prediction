@@ -1,0 +1,268 @@
+{
+  "source_url": "https://www.kaggle.com/api/v1/datasets/download/turkibintalib/saudi-arabia-used-cars-dataset",
+  "source_archive_sha256": "12063854b2bc9bde0f3ce494821cb8660b59ae7af2e1a623828cad79708f38ea",
+  "scope": "Historical 2021 used-car advertisements with observed positive prices",
+  "source_rows": 8248,
+  "eligible_rows": 5570,
+  "mileage_max_km": 1000000,
+  "mileage_unit": "km",
+  "mileage_unit_basis": "Project assumption; source files do not explicitly state the unit. Numeric values are unchanged.",
+  "high_mileage_exclusions": 23,
+  "selected_model": "Neural network",
+  "selection_metric": "mean five-fold group MAE in SAR",
+  "development_rows": 4457,
+  "test_rows": 1113,
+  "overlapping_specification_groups": 0,
+  "seed": 42,
+  "fold_sizes": [
+    {
+      "fold": 1,
+      "training_rows": 3565,
+      "neural_fit_rows": 3028,
+      "early_stopping_rows": 537,
+      "assessment_rows": 892
+    },
+    {
+      "fold": 2,
+      "training_rows": 3565,
+      "neural_fit_rows": 3032,
+      "early_stopping_rows": 533,
+      "assessment_rows": 892
+    },
+    {
+      "fold": 3,
+      "training_rows": 3566,
+      "neural_fit_rows": 3030,
+      "early_stopping_rows": 536,
+      "assessment_rows": 891
+    },
+    {
+      "fold": 4,
+      "training_rows": 3566,
+      "neural_fit_rows": 3032,
+      "early_stopping_rows": 534,
+      "assessment_rows": 891
+    },
+    {
+      "fold": 5,
+      "training_rows": 3566,
+      "neural_fit_rows": 3032,
+      "early_stopping_rows": 534,
+      "assessment_rows": 891
+    }
+  ],
+  "neural_config": {
+    "max_epochs": 150,
+    "patience": 15,
+    "min_delta_SAR": 1.0,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01
+  },
+  "neural_fold_epochs": [
+    27,
+    18,
+    15,
+    15,
+    141
+  ],
+  "final_neural_epochs": 18,
+  "cross_validation_summary": [
+    {
+      "model": "Neural network",
+      "mean_MAE_SAR": 17561.303651352064,
+      "std_MAE_SAR": 789.971150778447,
+      "mean_RMSE_SAR": 35271.96898899398,
+      "mean_R2": 0.7800863721194712,
+      "folds": 5
+    },
+    {
+      "model": "Ridge",
+      "mean_MAE_SAR": 21744.522023377514,
+      "std_MAE_SAR": 504.97825098945344,
+      "mean_RMSE_SAR": 46144.9902069224,
+      "mean_R2": 0.627380887606747,
+      "folds": 5
+    },
+    {
+      "model": "Random Forest",
+      "mean_MAE_SAR": 22007.790539171092,
+      "std_MAE_SAR": 1140.426392557159,
+      "mean_RMSE_SAR": 48445.31953098599,
+      "mean_R2": 0.5895868291544831,
+      "folds": 5
+    },
+    {
+      "model": "Median reference",
+      "mean_MAE_SAR": 44131.075308803185,
+      "std_MAE_SAR": 1674.3910071002788,
+      "mean_RMSE_SAR": 78406.28531503255,
+      "mean_R2": -0.07277904655844339,
+      "folds": 5
+    }
+  ],
+  "cross_validation_folds": [
+    {
+      "model": "Median reference",
+      "fold": 1,
+      "MAE_SAR": 45555.89882286995,
+      "RMSE_SAR": 79299.59988078957,
+      "R2": -0.06134908791167404
+    },
+    {
+      "model": "Ridge",
+      "fold": 1,
+      "MAE_SAR": 22330.040313173304,
+      "RMSE_SAR": 46972.41556165026,
+      "R2": 0.6276065378391795
+    },
+    {
+      "model": "Random Forest",
+      "fold": 1,
+      "MAE_SAR": 22227.476993215696,
+      "RMSE_SAR": 48750.41651026858,
+      "R2": 0.5988812898585814
+    },
+    {
+      "model": "Median reference",
+      "fold": 2,
+      "MAE_SAR": 41426.627802690586,
+      "RMSE_SAR": 72362.75870843108,
+      "R2": -0.056711007724926876
+    },
+    {
+      "model": "Ridge",
+      "fold": 2,
+      "MAE_SAR": 21035.065144491837,
+      "RMSE_SAR": 44066.81487422332,
+      "R2": 0.6081234074392876
+    },
+    {
+      "model": "Random Forest",
+      "fold": 2,
+      "MAE_SAR": 20103.051784106287,
+      "RMSE_SAR": 45317.10449075456,
+      "R2": 0.5855708384825253
+    },
+    {
+      "model": "Median reference",
+      "fold": 3,
+      "MAE_SAR": 44069.677004419194,
+      "RMSE_SAR": 78790.51816010258,
+      "R2": -0.0797926693532296
+    },
+    {
+      "model": "Ridge",
+      "fold": 3,
+      "MAE_SAR": 21451.13320981078,
+      "RMSE_SAR": 47732.84828644598,
+      "R2": 0.6036971808390157
+    },
+    {
+      "model": "Random Forest",
+      "fold": 3,
+      "MAE_SAR": 21995.503728415504,
+      "RMSE_SAR": 50683.153906853724,
+      "R2": 0.5531932493089683
+    },
+    {
+      "model": "Median reference",
+      "fold": 4,
+      "MAE_SAR": 45497.01526988636,
+      "RMSE_SAR": 82192.2764758923,
+      "R2": -0.0865954643686091
+    },
+    {
+      "model": "Ridge",
+      "fold": 4,
+      "MAE_SAR": 21971.80465023499,
+      "RMSE_SAR": 45554.44884007838,
+      "R2": 0.6662145031761932
+    },
+    {
+      "model": "Random Forest",
+      "fold": 4,
+      "MAE_SAR": 22649.860762622076,
+      "RMSE_SAR": 48100.778538786435,
+      "R2": 0.6278568058955865
+    },
+    {
+      "model": "Median reference",
+      "fold": 5,
+      "MAE_SAR": 44106.15764414983,
+      "RMSE_SAR": 79386.27334994722,
+      "R2": -0.07944700343377731
+    },
+    {
+      "model": "Ridge",
+      "fold": 5,
+      "MAE_SAR": 21934.566799176664,
+      "RMSE_SAR": 46398.42347221406,
+      "R2": 0.6312628087400588
+    },
+    {
+      "model": "Random Forest",
+      "fold": 5,
+      "MAE_SAR": 23063.059427495904,
+      "RMSE_SAR": 49375.14420826665,
+      "R2": 0.5824319622267541
+    },
+    {
+      "model": "Neural network",
+      "fold": 1,
+      "MAE_SAR": 17197.65951798101,
+      "RMSE_SAR": 31750.57872352393,
+      "R2": 0.8298548592835855
+    },
+    {
+      "model": "Neural network",
+      "fold": 2,
+      "MAE_SAR": 17950.492898025856,
+      "RMSE_SAR": 35950.90448115911,
+      "R2": 0.739177145664309
+    },
+    {
+      "model": "Neural network",
+      "fold": 3,
+      "MAE_SAR": 17461.58767580317,
+      "RMSE_SAR": 39466.59876019112,
+      "R2": 0.7290732655325047
+    },
+    {
+      "model": "Neural network",
+      "fold": 4,
+      "MAE_SAR": 18647.154646508487,
+      "RMSE_SAR": 36973.19014656087,
+      "R2": 0.780123042963841
+    },
+    {
+      "model": "Neural network",
+      "fold": 5,
+      "MAE_SAR": 16549.623518441796,
+      "RMSE_SAR": 32218.572833534847,
+      "R2": 0.8222035471531155
+    }
+  ],
+  "holdout": {
+    "MAE_SAR": 16186.417235231356,
+    "RMSE_SAR": 29690.887397229722,
+    "R2": 0.8575896102773892
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.0"
+  },
+  "limitations": [
+    "Historical 2021 advertisements, not current-market valuations or confirmed transactions.",
+    "Only used vehicles with observed positive advertised prices were modelled.",
+    "Observed mileage above 1,000,000 km is outside the modelling scope.",
+    "Specification groups reduce duplicate leakage but cannot identify every relisted vehicle.",
+    "Mileage is assumed to be in kilometres by project decision; the original files do not explicitly document the unit.",
+    "Rare makes, unseen combinations, and inputs outside training coverage may be unreliable.",
+    "The candidate set was fixed and no accuracy target was forced."
+  ]
+}

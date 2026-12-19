@@ -1,0 +1,4018 @@
+[
+  {
+    "input": {
+      "Year": 2016.0,
+      "Engine_Size": 2.7,
+      "Mileage": 100000.0,
+      "Make": "Toyota",
+      "Type": "4Runner",
+      "Origin": "Saudi",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Riyadh"
+    },
+    "expected_SAR": 65035.23046875
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Arnage",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Qassim",
+      "Year": 2020,
+      "Engine_Size": null,
+      "Mileage": 707479
+    },
+    "expected_SAR": 236180.1875
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Flying Spur",
+      "Origin": "Gulf Arabic",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Medina",
+      "Year": 2000,
+      "Engine_Size": 7.58209290616664,
+      "Mileage": 399128
+    },
+    "expected_SAR": 44617.29296875
+  },
+  {
+    "input": {
+      "Make": "Hummer",
+      "Type": "H-2",
+      "Origin": "Gulf Arabic",
+      "Color": "Navy",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Sakaka",
+      "Year": 2007,
+      "Engine_Size": 3.836207745038947,
+      "Mileage": 873631
+    },
+    "expected_SAR": 47537.38671875
+  },
+  {
+    "input": {
+      "Make": "Lifan",
+      "Type": "LF X60",
+      "Origin": "Unknown",
+      "Color": "Orange",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Dammam",
+      "Year": 1966,
+      "Engine_Size": 2.2343159365403826,
+      "Mileage": 614776
+    },
+    "expected_SAR": 7872.89208984375
+  },
+  {
+    "input": {
+      "Make": "Hyundai",
+      "Type": "Genesis",
+      "Origin": "Saudi",
+      "Color": "Golden",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Taef",
+      "Year": 1990,
+      "Engine_Size": 2.5157708726742856,
+      "Mileage": 117016
+    },
+    "expected_SAR": 16467.625
+  },
+  {
+    "input": {
+      "Make": "MINI",
+      "Type": "Copper",
+      "Origin": "Other",
+      "Color": "Bronze",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Hail",
+      "Year": 2004,
+      "Engine_Size": 3.4989331310563285,
+      "Mileage": 749051
+    },
+    "expected_SAR": 28756.50390625
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Arar",
+      "Year": 1971,
+      "Engine_Size": 2.5992656198008666,
+      "Mileage": 6725
+    },
+    "expected_SAR": 15273.7431640625
+  },
+  {
+    "input": {
+      "Make": "MINI",
+      "Type": "Countryman",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Aseer",
+      "Year": 1990,
+      "Engine_Size": 5.54992956762315,
+      "Mileage": 125903
+    },
+    "expected_SAR": 20804.3515625
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "B50",
+      "Origin": "Other",
+      "Color": "Orange",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Khobar",
+      "Year": 2000,
+      "Engine_Size": 5.428635205263967,
+      "Mileage": 503331
+    },
+    "expected_SAR": 14271.591796875
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "Galant",
+      "Origin": "Other",
+      "Color": "Oily",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Yanbu",
+      "Year": 1987,
+      "Engine_Size": 7.827224586145329,
+      "Mileage": 210622
+    },
+    "expected_SAR": 5698.64404296875
+  },
+  {
+    "input": {
+      "Make": "Peugeot",
+      "Type": "3008",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Najran",
+      "Year": 2008,
+      "Engine_Size": 6.3145083226191,
+      "Mileage": 365808
+    },
+    "expected_SAR": 23261.521484375
+  },
+  {
+    "input": {
+      "Make": "Jaguar",
+      "Type": "F-Pace",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Baha",
+      "Year": 2005,
+      "Engine_Size": 4.695017842011099,
+      "Mileage": 145228
+    },
+    "expected_SAR": 34299.55859375
+  },
+  {
+    "input": {
+      "Make": "Subaru",
+      "Type": "Forester",
+      "Origin": "Unknown",
+      "Color": "Blue",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jazan",
+      "Year": 1985,
+      "Engine_Size": 3.412096713183012,
+      "Mileage": 567291
+    },
+    "expected_SAR": 10008.4375
+  },
+  {
+    "input": {
+      "Make": "Land Rover",
+      "Type": "Discovery",
+      "Origin": "Unknown",
+      "Color": "Black",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Wadi Dawasir",
+      "Year": 2004,
+      "Engine_Size": 3.1269596916761566,
+      "Mileage": 872262
+    },
+    "expected_SAR": 19067.462890625
+  },
+  {
+    "input": {
+      "Make": "Subaru",
+      "Type": "Forester",
+      "Origin": "Unknown",
+      "Color": "Bronze",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Qurayyat",
+      "Year": 1969,
+      "Engine_Size": 8.220819172350733,
+      "Mileage": 410253
+    },
+    "expected_SAR": 7768.16650390625
+  },
+  {
+    "input": {
+      "Make": "Fiat",
+      "Type": "500",
+      "Origin": "Gulf Arabic",
+      "Color": "Orange",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jubail",
+      "Year": 2013,
+      "Engine_Size": 7.068156238681681,
+      "Mileage": 647545
+    },
+    "expected_SAR": 26066.75
+  },
+  {
+    "input": {
+      "Make": "MG",
+      "Type": "HS",
+      "Origin": "Other",
+      "Color": "Oily",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Najran",
+      "Year": 1987,
+      "Engine_Size": 1.3329133908951398,
+      "Mileage": 444642
+    },
+    "expected_SAR": 4688.8212890625
+  },
+  {
+    "input": {
+      "Make": "BYD",
+      "Type": "F3",
+      "Origin": "Other",
+      "Color": "Oily",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Medina",
+      "Year": 1973,
+      "Engine_Size": 8.400960947014378,
+      "Mileage": 522997
+    },
+    "expected_SAR": 4811.72265625
+  },
+  {
+    "input": {
+      "Make": "Kia",
+      "Type": "Sportage",
+      "Origin": "Other",
+      "Color": "Oily",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Medina",
+      "Year": 1991,
+      "Engine_Size": 7.26188181800229,
+      "Mileage": 74549
+    },
+    "expected_SAR": 21312.650390625
+  },
+  {
+    "input": {
+      "Make": "Fiat",
+      "Type": "Fiorino",
+      "Origin": "Saudi",
+      "Color": "Grey",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Khobar",
+      "Year": 1978,
+      "Engine_Size": 3.6525519787404175,
+      "Mileage": 468653
+    },
+    "expected_SAR": 6700.97021484375
+  },
+  {
+    "input": {
+      "Make": "Hyundai",
+      "Type": "Veracruz",
+      "Origin": "Other",
+      "Color": "Brown",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Abha",
+      "Year": 1971,
+      "Engine_Size": 5.432289148312395,
+      "Mileage": 97807
+    },
+    "expected_SAR": 11112.1953125
+  },
+  {
+    "input": {
+      "Make": "MG",
+      "Type": "ZS",
+      "Origin": "Gulf Arabic",
+      "Color": "Brown",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Qurayyat",
+      "Year": 1969,
+      "Engine_Size": 8.328094761100864,
+      "Mileage": 207270
+    },
+    "expected_SAR": 11326.4013671875
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "Other",
+      "Origin": "Gulf Arabic",
+      "Color": "Blue",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Besha",
+      "Year": 2010,
+      "Engine_Size": 3.5371111425817228,
+      "Mileage": 857614
+    },
+    "expected_SAR": 14701.625
+  },
+  {
+    "input": {
+      "Make": "Lifan",
+      "Type": "LF X60",
+      "Origin": "Saudi",
+      "Color": "Grey",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Wadi Dawasir",
+      "Year": 1973,
+      "Engine_Size": 1.359284955138632,
+      "Mileage": 391644
+    },
+    "expected_SAR": 7385.763671875
+  },
+  {
+    "input": {
+      "Make": "Volvo",
+      "Type": "FH",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Taef",
+      "Year": 1993,
+      "Engine_Size": 3.527432414646344,
+      "Mileage": 694834
+    },
+    "expected_SAR": 20174.298828125
+  },
+  {
+    "input": {
+      "Make": "Rolls-Royce",
+      "Type": "Ghost",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Qurayyat",
+      "Year": 1978,
+      "Engine_Size": null,
+      "Mileage": 216949
+    },
+    "expected_SAR": 25213.890625
+  },
+  {
+    "input": {
+      "Make": "Aston Martin",
+      "Type": "DB9",
+      "Origin": "Gulf Arabic",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Medina",
+      "Year": 2014,
+      "Engine_Size": 2.571477325716586,
+      "Mileage": 279360
+    },
+    "expected_SAR": 159950.96875
+  },
+  {
+    "input": {
+      "Make": "Land Rover",
+      "Type": "Defender",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Hail",
+      "Year": 1964,
+      "Engine_Size": 2.837248239990842,
+      "Mileage": 118727
+    },
+    "expected_SAR": 11242.6787109375
+  },
+  {
+    "input": {
+      "Make": "Aston Martin",
+      "Type": "Vantage",
+      "Origin": "Unknown",
+      "Color": "Black",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Qassim",
+      "Year": 1975,
+      "Engine_Size": 7.432996209458102,
+      "Mileage": 643895
+    },
+    "expected_SAR": 12275.08203125
+  },
+  {
+    "input": {
+      "Make": "Kia",
+      "Type": "Soul",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Khobar",
+      "Year": 1986,
+      "Engine_Size": 3.407589534247518,
+      "Mileage": 439777
+    },
+    "expected_SAR": 9815.830078125
+  },
+  {
+    "input": {
+      "Make": "Isuzu",
+      "Type": "D-MAX",
+      "Origin": "Other",
+      "Color": "Yellow",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Taef",
+      "Year": 1995,
+      "Engine_Size": 6.071800893448681,
+      "Mileage": 95397
+    },
+    "expected_SAR": 46682.69140625
+  },
+  {
+    "input": {
+      "Make": "Aston Martin",
+      "Type": "Vantage",
+      "Origin": "Gulf Arabic",
+      "Color": "Red",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Medina",
+      "Year": 2017,
+      "Engine_Size": 7.434887324903766,
+      "Mileage": 420697
+    },
+    "expected_SAR": 250055.796875
+  },
+  {
+    "input": {
+      "Make": "Lifan",
+      "Type": "LF X60",
+      "Origin": "Unknown",
+      "Color": "Another Color",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Sakaka",
+      "Year": 2009,
+      "Engine_Size": 2.8611259357314696,
+      "Mileage": 477740
+    },
+    "expected_SAR": 26656.185546875
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "Attrage",
+      "Origin": "Unknown",
+      "Color": "White",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Hail",
+      "Year": 1988,
+      "Engine_Size": 6.215448204639793,
+      "Mileage": 780755
+    },
+    "expected_SAR": 5608.0537109375
+  },
+  {
+    "input": {
+      "Make": "Genesis",
+      "Type": "Prestige",
+      "Origin": "Other",
+      "Color": "Grey",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Yanbu",
+      "Year": 2010,
+      "Engine_Size": 1.8422246388329997,
+      "Mileage": 59996
+    },
+    "expected_SAR": 59338.34375
+  },
+  {
+    "input": {
+      "Make": "INFINITI",
+      "Type": "QX",
+      "Origin": "Other",
+      "Color": "Blue",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 2016,
+      "Engine_Size": 2.3242537818822253,
+      "Mileage": 256320
+    },
+    "expected_SAR": 82539.15625
+  },
+  {
+    "input": {
+      "Make": "Chery",
+      "Type": "Tiggo",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Qurayyat",
+      "Year": 1973,
+      "Engine_Size": 1.427055461017403,
+      "Mileage": 532070
+    },
+    "expected_SAR": 9116.5908203125
+  },
+  {
+    "input": {
+      "Make": "BMW",
+      "Type": "The 7",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Yanbu",
+      "Year": 2014,
+      "Engine_Size": 7.809053014577648,
+      "Mileage": 39223
+    },
+    "expected_SAR": 109558.5234375
+  },
+  {
+    "input": {
+      "Make": "Isuzu",
+      "Type": "Dyna",
+      "Origin": "Unknown",
+      "Color": "Bronze",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Khobar",
+      "Year": 1966,
+      "Engine_Size": 3.9889131076765727,
+      "Mileage": 471425
+    },
+    "expected_SAR": 12686.5400390625
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H6",
+      "Origin": "Gulf Arabic",
+      "Color": "Black",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Hafar Al-Batin",
+      "Year": 1969,
+      "Engine_Size": 7.748599612782022,
+      "Mileage": 812398
+    },
+    "expected_SAR": 8907.96484375
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "T77",
+      "Origin": "Other",
+      "Color": "Silver",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Najran",
+      "Year": 1971,
+      "Engine_Size": 5.288544287581098,
+      "Mileage": 462849
+    },
+    "expected_SAR": 6186.4658203125
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "Nativa",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Qassim",
+      "Year": 1978,
+      "Engine_Size": 2.118147287631655,
+      "Mileage": 430142
+    },
+    "expected_SAR": 6551.546875
+  },
+  {
+    "input": {
+      "Make": "Chevrolet",
+      "Type": "Silverado",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Dammam",
+      "Year": 1985,
+      "Engine_Size": 6.485946763647563,
+      "Mileage": 267259
+    },
+    "expected_SAR": 16045.38671875
+  },
+  {
+    "input": {
+      "Make": "GAC",
+      "Type": "GS3",
+      "Origin": "Unknown",
+      "Color": "Orange",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Riyadh",
+      "Year": 1994,
+      "Engine_Size": 7.788483910188996,
+      "Mileage": 587363
+    },
+    "expected_SAR": 16067.576171875
+  },
+  {
+    "input": {
+      "Make": "Classic",
+      "Type": "Cadillac",
+      "Origin": "Saudi",
+      "Color": "Grey",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Aseer",
+      "Year": 1975,
+      "Engine_Size": 6.558385030547986,
+      "Mileage": 774661
+    },
+    "expected_SAR": 6649.8994140625
+  },
+  {
+    "input": {
+      "Make": "Mercedes",
+      "Type": "R",
+      "Origin": "Gulf Arabic",
+      "Color": "Yellow",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Makkah",
+      "Year": 1968,
+      "Engine_Size": 8.48751858160501,
+      "Mileage": 123753
+    },
+    "expected_SAR": 16336.8310546875
+  },
+  {
+    "input": {
+      "Make": "Volkswagen",
+      "Type": "Touareg",
+      "Origin": "Gulf Arabic",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Sabya",
+      "Year": 2018,
+      "Engine_Size": 3.0270668307134976,
+      "Mileage": 531109
+    },
+    "expected_SAR": 36445.96484375
+  },
+  {
+    "input": {
+      "Make": "Nissan",
+      "Type": "Pathfinder",
+      "Origin": "Gulf Arabic",
+      "Color": "Grey",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Jouf",
+      "Year": 1996,
+      "Engine_Size": 4.727881223849819,
+      "Mileage": 470416
+    },
+    "expected_SAR": 14908.0693359375
+  },
+  {
+    "input": {
+      "Make": "Mazda",
+      "Type": "3",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Makkah",
+      "Year": 1970,
+      "Engine_Size": 1.936828527200884,
+      "Mileage": 79029
+    },
+    "expected_SAR": 8871.099609375
+  },
+  {
+    "input": {
+      "Make": "Suzuki",
+      "Type": "Grand Vitara",
+      "Origin": "Saudi",
+      "Color": "Orange",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Namas",
+      "Year": 1982,
+      "Engine_Size": 8.186932378892287,
+      "Mileage": 686303
+    },
+    "expected_SAR": 11448.236328125
+  },
+  {
+    "input": {
+      "Make": "Lifan",
+      "Type": "LF X60",
+      "Origin": "Unknown",
+      "Color": "Golden",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Medina",
+      "Year": 1972,
+      "Engine_Size": null,
+      "Mileage": 394170
+    },
+    "expected_SAR": 9507.5751953125
+  },
+  {
+    "input": {
+      "Make": "Mercedes",
+      "Type": "GL",
+      "Origin": "Gulf Arabic",
+      "Color": "Orange",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Wadi Dawasir",
+      "Year": 1991,
+      "Engine_Size": 4.01087578784661,
+      "Mileage": 887970
+    },
+    "expected_SAR": 16799.375
+  },
+  {
+    "input": {
+      "Make": "Nissan",
+      "Type": "X-Terra",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Aseer",
+      "Year": 2000,
+      "Engine_Size": 1.9753734266809007,
+      "Mileage": 529473
+    },
+    "expected_SAR": 13709.5625
+  },
+  {
+    "input": {
+      "Make": "Aston Martin",
+      "Type": "DB9",
+      "Origin": "Saudi",
+      "Color": "Another Color",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Sakaka",
+      "Year": 1990,
+      "Engine_Size": 4.5385130165431455,
+      "Mileage": 271804
+    },
+    "expected_SAR": 34782.7734375
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Victoria",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Hafar Al-Batin",
+      "Year": 2014,
+      "Engine_Size": 3.2712675029123117,
+      "Mileage": 753223
+    },
+    "expected_SAR": 37987.19140625
+  },
+  {
+    "input": {
+      "Make": "Audi",
+      "Type": "Q5",
+      "Origin": "Saudi",
+      "Color": "Yellow",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Najran",
+      "Year": 2015,
+      "Engine_Size": 1.2319960256357554,
+      "Mileage": 216821
+    },
+    "expected_SAR": 58152.55859375
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Flying Spur",
+      "Origin": "Gulf Arabic",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Abha",
+      "Year": 2001,
+      "Engine_Size": 1.2893016839575697,
+      "Mileage": 4986
+    },
+    "expected_SAR": 68344.1640625
+  },
+  {
+    "input": {
+      "Make": "Chevrolet",
+      "Type": "Caprice Classic",
+      "Origin": "Unknown",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Arar",
+      "Year": 1966,
+      "Engine_Size": 7.40771082913341,
+      "Mileage": 835023
+    },
+    "expected_SAR": 2583.94384765625
+  },
+  {
+    "input": {
+      "Make": "Porsche",
+      "Type": "911",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Jazan",
+      "Year": 1975,
+      "Engine_Size": 1.9993894344451446,
+      "Mileage": 454127
+    },
+    "expected_SAR": 16198.7783203125
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Saudi",
+      "Color": "Oily",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Al-Medina",
+      "Year": 2006,
+      "Engine_Size": 2.544331926951233,
+      "Mileage": 243756
+    },
+    "expected_SAR": 19948.455078125
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Arnage",
+      "Origin": "Saudi",
+      "Color": "Yellow",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Ahsa",
+      "Year": 1965,
+      "Engine_Size": 8.073165690934538,
+      "Mileage": 638649
+    },
+    "expected_SAR": 12242.9755859375
+  },
+  {
+    "input": {
+      "Make": "Lexus",
+      "Type": "UX",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Hafar Al-Batin",
+      "Year": 1990,
+      "Engine_Size": 7.272647586731264,
+      "Mileage": 572804
+    },
+    "expected_SAR": 19511.87890625
+  },
+  {
+    "input": {
+      "Make": "Renault",
+      "Type": "Fluence",
+      "Origin": "Other",
+      "Color": "Blue",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Besha",
+      "Year": 2004,
+      "Engine_Size": 6.193865241962471,
+      "Mileage": 846541
+    },
+    "expected_SAR": 10803.5595703125
+  },
+  {
+    "input": {
+      "Make": "Kia",
+      "Type": "Mohave",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Taef",
+      "Year": 1970,
+      "Engine_Size": 2.0727568789821227,
+      "Mileage": 250340
+    },
+    "expected_SAR": 8261.83203125
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Flying Spur",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Najran",
+      "Year": 1987,
+      "Engine_Size": 2.741028213575696,
+      "Mileage": 529517
+    },
+    "expected_SAR": 11381.1630859375
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H2",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Jazan",
+      "Year": 1976,
+      "Engine_Size": 5.5796634649769254,
+      "Mileage": 509238
+    },
+    "expected_SAR": 13006.03515625
+  },
+  {
+    "input": {
+      "Make": "Kia",
+      "Type": "Cerato",
+      "Origin": "Saudi",
+      "Color": "Oily",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Besha",
+      "Year": 1995,
+      "Engine_Size": 4.451345561439121,
+      "Mileage": 563449
+    },
+    "expected_SAR": 7585.79150390625
+  },
+  {
+    "input": {
+      "Make": "Nissan",
+      "Type": "X-Trail",
+      "Origin": "Other",
+      "Color": "Yellow",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Khobar",
+      "Year": 2016,
+      "Engine_Size": 5.029063401464794,
+      "Mileage": 468296
+    },
+    "expected_SAR": 46046.98046875
+  },
+  {
+    "input": {
+      "Make": "Ferrari",
+      "Type": "GTB 599 Fiorano",
+      "Origin": "Gulf Arabic",
+      "Color": "Brown",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jeddah",
+      "Year": 1970,
+      "Engine_Size": 1.5764731765835496,
+      "Mileage": 757810
+    },
+    "expected_SAR": 9475.6279296875
+  },
+  {
+    "input": {
+      "Make": "Peugeot",
+      "Type": "Boxer",
+      "Origin": "Gulf Arabic",
+      "Color": "Brown",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Medina",
+      "Year": 2006,
+      "Engine_Size": 1.1174627484805661,
+      "Mileage": 744473
+    },
+    "expected_SAR": 13230.498046875
+  },
+  {
+    "input": {
+      "Make": "Foton",
+      "Type": "Mini Van",
+      "Origin": "Unknown",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Arar",
+      "Year": 1970,
+      "Engine_Size": 3.91935488862602,
+      "Mileage": 862590
+    },
+    "expected_SAR": 3465.7978515625
+  },
+  {
+    "input": {
+      "Make": "Land Rover",
+      "Type": "LR2",
+      "Origin": "Unknown",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Riyadh",
+      "Year": 2004,
+      "Engine_Size": 4.102733561309198,
+      "Mileage": 576836
+    },
+    "expected_SAR": 15278.9443359375
+  },
+  {
+    "input": {
+      "Make": "GAC",
+      "Type": "GS8",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Medina",
+      "Year": 2012,
+      "Engine_Size": 8.913064021468845,
+      "Mileage": 500417
+    },
+    "expected_SAR": 27468.84765625
+  },
+  {
+    "input": {
+      "Make": "Chevrolet",
+      "Type": "Impala",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Jeddah",
+      "Year": 1986,
+      "Engine_Size": 1.6403942691694802,
+      "Mileage": 679822
+    },
+    "expected_SAR": 8963.6357421875
+  },
+  {
+    "input": {
+      "Make": "Audi",
+      "Type": "A5",
+      "Origin": "Other",
+      "Color": "Grey",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Medina",
+      "Year": 1966,
+      "Engine_Size": 2.86281827954965,
+      "Mileage": 262924
+    },
+    "expected_SAR": 12365.525390625
+  },
+  {
+    "input": {
+      "Make": "Subaru",
+      "Type": "Forester",
+      "Origin": "Other",
+      "Color": "Yellow",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Abha",
+      "Year": 1977,
+      "Engine_Size": null,
+      "Mileage": 573866
+    },
+    "expected_SAR": 9432.328125
+  },
+  {
+    "input": {
+      "Make": "BYD",
+      "Type": "F3",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Makkah",
+      "Year": 1984,
+      "Engine_Size": 5.316219482093429,
+      "Mileage": 304677
+    },
+    "expected_SAR": 8437.7568359375
+  },
+  {
+    "input": {
+      "Make": "BMW",
+      "Type": "X",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Qassim",
+      "Year": 1992,
+      "Engine_Size": 8.2764179509708,
+      "Mileage": 528453
+    },
+    "expected_SAR": 13105.775390625
+  },
+  {
+    "input": {
+      "Make": "Changan",
+      "Type": "CS85",
+      "Origin": "Other",
+      "Color": "Golden",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Jubail",
+      "Year": 1986,
+      "Engine_Size": 8.338701380413408,
+      "Mileage": 567786
+    },
+    "expected_SAR": 9907.4697265625
+  },
+  {
+    "input": {
+      "Make": "Cadillac",
+      "Type": "ATS",
+      "Origin": "Gulf Arabic",
+      "Color": "Another Color",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Arar",
+      "Year": 2017,
+      "Engine_Size": 4.585658626054972,
+      "Mileage": 276851
+    },
+    "expected_SAR": 69919.96875
+  },
+  {
+    "input": {
+      "Make": "Chery",
+      "Type": "Tiggo",
+      "Origin": "Saudi",
+      "Color": "Another Color",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Qassim",
+      "Year": 2000,
+      "Engine_Size": 8.854447580340285,
+      "Mileage": 558360
+    },
+    "expected_SAR": 19495.6953125
+  },
+  {
+    "input": {
+      "Make": "Renault",
+      "Type": "Duster",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Qurayyat",
+      "Year": 2008,
+      "Engine_Size": 7.934411506095412,
+      "Mileage": 102782
+    },
+    "expected_SAR": 21101.939453125
+  },
+  {
+    "input": {
+      "Make": "Volkswagen",
+      "Type": "Passat",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Wadi Dawasir",
+      "Year": 2019,
+      "Engine_Size": 8.876624651452996,
+      "Mileage": 259477
+    },
+    "expected_SAR": 54098.72265625
+  },
+  {
+    "input": {
+      "Make": "Peugeot",
+      "Type": "307",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Jouf",
+      "Year": 2008,
+      "Engine_Size": 4.917597934535247,
+      "Mileage": 886988
+    },
+    "expected_SAR": 6553.60302734375
+  },
+  {
+    "input": {
+      "Make": "Audi",
+      "Type": "Q7",
+      "Origin": "Other",
+      "Color": "Brown",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Al-Ahsa",
+      "Year": 1968,
+      "Engine_Size": 5.443693681102111,
+      "Mileage": 721874
+    },
+    "expected_SAR": 8777.099609375
+  },
+  {
+    "input": {
+      "Make": "Ferrari",
+      "Type": "GTB 599 Fiorano",
+      "Origin": "Other",
+      "Color": "Silver",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Hafar Al-Batin",
+      "Year": 1966,
+      "Engine_Size": 1.874258328916464,
+      "Mileage": 607808
+    },
+    "expected_SAR": 15379.1044921875
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Grand Marquis",
+      "Origin": "Saudi",
+      "Color": "Red",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Qurayyat",
+      "Year": 1966,
+      "Engine_Size": 2.8762812035303886,
+      "Mileage": 559746
+    },
+    "expected_SAR": 7805.27880859375
+  },
+  {
+    "input": {
+      "Make": "Other",
+      "Type": "Other",
+      "Origin": "Unknown",
+      "Color": "Green",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Aseer",
+      "Year": 1965,
+      "Engine_Size": 4.210844460427103,
+      "Mileage": 806082
+    },
+    "expected_SAR": 4675.56591796875
+  },
+  {
+    "input": {
+      "Make": "MG",
+      "Type": "5",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Jubail",
+      "Year": 2012,
+      "Engine_Size": 3.3915492089512442,
+      "Mileage": 531329
+    },
+    "expected_SAR": 8135.1640625
+  },
+  {
+    "input": {
+      "Make": "Hummer",
+      "Type": "H3",
+      "Origin": "Gulf Arabic",
+      "Color": "Brown",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Namas",
+      "Year": 1983,
+      "Engine_Size": 6.74111318113254,
+      "Mileage": 726708
+    },
+    "expected_SAR": 9952.55078125
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Arnage",
+      "Origin": "Unknown",
+      "Color": "Oily",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jubail",
+      "Year": 1996,
+      "Engine_Size": 8.980640298103339,
+      "Mileage": 630823
+    },
+    "expected_SAR": 13711.2099609375
+  },
+  {
+    "input": {
+      "Make": "Mercedes",
+      "Type": "GL",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Jeddah",
+      "Year": 1984,
+      "Engine_Size": 1.5373333507821352,
+      "Mileage": 181861
+    },
+    "expected_SAR": 18051.177734375
+  },
+  {
+    "input": {
+      "Make": "Changan",
+      "Type": "CS75",
+      "Origin": "Gulf Arabic",
+      "Color": "Brown",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Tabouk",
+      "Year": 1987,
+      "Engine_Size": 8.673674182756606,
+      "Mileage": 676792
+    },
+    "expected_SAR": 9818.0205078125
+  },
+  {
+    "input": {
+      "Make": "Isuzu",
+      "Type": "Dyna",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Arar",
+      "Year": 2016,
+      "Engine_Size": 5.236336442280579,
+      "Mileage": 668112
+    },
+    "expected_SAR": 31775.361328125
+  },
+  {
+    "input": {
+      "Make": "GAC",
+      "Type": "GS3",
+      "Origin": "Saudi",
+      "Color": "Oily",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Tabouk",
+      "Year": 1982,
+      "Engine_Size": 2.2435325126673797,
+      "Mileage": 786895
+    },
+    "expected_SAR": 6770.296875
+  },
+  {
+    "input": {
+      "Make": "Ashok",
+      "Type": "Leyland",
+      "Origin": "Gulf Arabic",
+      "Color": "Navy",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Sabya",
+      "Year": 1988,
+      "Engine_Size": 4.810058468693805,
+      "Mileage": 895232
+    },
+    "expected_SAR": 10399.6669921875
+  },
+  {
+    "input": {
+      "Make": "Kia",
+      "Type": "K5",
+      "Origin": "Other",
+      "Color": "Silver",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Sabya",
+      "Year": 1996,
+      "Engine_Size": 1.815153258516359,
+      "Mileage": 587665
+    },
+    "expected_SAR": 6276.662109375
+  },
+  {
+    "input": {
+      "Make": "Chrysler",
+      "Type": "300",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Al-Jouf",
+      "Year": 2019,
+      "Engine_Size": 1.8240214730412703,
+      "Mileage": 37067
+    },
+    "expected_SAR": 73599.25
+  },
+  {
+    "input": {
+      "Make": "BMW",
+      "Type": "X",
+      "Origin": "Saudi",
+      "Color": "Another Color",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Jeddah",
+      "Year": 1966,
+      "Engine_Size": 1.8928029459938136,
+      "Mileage": 346115
+    },
+    "expected_SAR": 8059.02392578125
+  },
+  {
+    "input": {
+      "Make": "Foton",
+      "Type": "Mini Van",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Yanbu",
+      "Year": 1986,
+      "Engine_Size": 4.332877064553183,
+      "Mileage": 1594
+    },
+    "expected_SAR": 16724.54296875
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Marquis",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Baha",
+      "Year": 1991,
+      "Engine_Size": null,
+      "Mileage": 388251
+    },
+    "expected_SAR": 13033.763671875
+  },
+  {
+    "input": {
+      "Make": "Jaguar",
+      "Type": "XF",
+      "Origin": "Other",
+      "Color": "Silver",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 1991,
+      "Engine_Size": 6.4660668612705035,
+      "Mileage": 205505
+    },
+    "expected_SAR": 27758.958984375
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "T77",
+      "Origin": "Other",
+      "Color": "Bronze",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Jeddah",
+      "Year": 2004,
+      "Engine_Size": 2.2036320924597925,
+      "Mileage": 42732
+    },
+    "expected_SAR": 17463.345703125
+  },
+  {
+    "input": {
+      "Make": "Foton",
+      "Type": "Mini Van",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Namas",
+      "Year": 1965,
+      "Engine_Size": 1.8850357404976261,
+      "Mileage": 558172
+    },
+    "expected_SAR": 9492.54296875
+  },
+  {
+    "input": {
+      "Make": "INFINITI",
+      "Type": "M",
+      "Origin": "Gulf Arabic",
+      "Color": "Navy",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Sakaka",
+      "Year": 2012,
+      "Engine_Size": 5.952952691415792,
+      "Mileage": 146553
+    },
+    "expected_SAR": 26446.896484375
+  },
+  {
+    "input": {
+      "Make": "Ashok",
+      "Type": "Leyland",
+      "Origin": "Unknown",
+      "Color": "Yellow",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Arar",
+      "Year": 1989,
+      "Engine_Size": 5.827395634666572,
+      "Mileage": 886186
+    },
+    "expected_SAR": 16498.388671875
+  },
+  {
+    "input": {
+      "Make": "Suzuki",
+      "Type": "Jimny",
+      "Origin": "Other",
+      "Color": "Red",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Jubail",
+      "Year": 1998,
+      "Engine_Size": 2.7308455618032115,
+      "Mileage": 372682
+    },
+    "expected_SAR": 13962.830078125
+  },
+  {
+    "input": {
+      "Make": "Lifan",
+      "Type": "LF X60",
+      "Origin": "Unknown",
+      "Color": "Black",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Dammam",
+      "Year": 1964,
+      "Engine_Size": 2.3239020606542002,
+      "Mileage": 652692
+    },
+    "expected_SAR": 6159.5341796875
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Other",
+      "Color": "Red",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Taef",
+      "Year": 1997,
+      "Engine_Size": 2.008210733973012,
+      "Mileage": 129432
+    },
+    "expected_SAR": 45959.7578125
+  },
+  {
+    "input": {
+      "Make": "MG",
+      "Type": "360",
+      "Origin": "Gulf Arabic",
+      "Color": "Blue",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Yanbu",
+      "Year": 1964,
+      "Engine_Size": 8.944676655444052,
+      "Mileage": 526216
+    },
+    "expected_SAR": 4450.8896484375
+  },
+  {
+    "input": {
+      "Make": "Ashok",
+      "Type": "Leyland",
+      "Origin": "Gulf Arabic",
+      "Color": "Navy",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Hail",
+      "Year": 1999,
+      "Engine_Size": 3.1854975320070107,
+      "Mileage": 45563
+    },
+    "expected_SAR": 42617.2578125
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Saudi",
+      "Color": "Black",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Yanbu",
+      "Year": 1964,
+      "Engine_Size": 5.765710197485819,
+      "Mileage": 208229
+    },
+    "expected_SAR": 8243.7197265625
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Namas",
+      "Year": 1986,
+      "Engine_Size": 6.4209661087983525,
+      "Mileage": 653220
+    },
+    "expected_SAR": 16981.7109375
+  },
+  {
+    "input": {
+      "Make": "Jaguar",
+      "Type": "XF",
+      "Origin": "Saudi",
+      "Color": "Brown",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Medina",
+      "Year": 1993,
+      "Engine_Size": 1.099759023529706,
+      "Mileage": 716446
+    },
+    "expected_SAR": 14257.646484375
+  },
+  {
+    "input": {
+      "Make": "Geely",
+      "Type": "Emgrand",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Taef",
+      "Year": 2003,
+      "Engine_Size": 2.194993250945206,
+      "Mileage": 865399
+    },
+    "expected_SAR": 9189.8984375
+  },
+  {
+    "input": {
+      "Make": "Great Wall",
+      "Type": "Wingle",
+      "Origin": "Gulf Arabic",
+      "Color": "Orange",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Yanbu",
+      "Year": 1975,
+      "Engine_Size": 4.758407105398623,
+      "Mileage": 660172
+    },
+    "expected_SAR": 6776.486328125
+  },
+  {
+    "input": {
+      "Make": "Lincoln",
+      "Type": "Navigator",
+      "Origin": "Saudi",
+      "Color": "Golden",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Riyadh",
+      "Year": 2008,
+      "Engine_Size": 5.559470549132211,
+      "Mileage": 94243
+    },
+    "expected_SAR": 52537.21484375
+  },
+  {
+    "input": {
+      "Make": "Mercedes",
+      "Type": "CL",
+      "Origin": "Unknown",
+      "Color": "Orange",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Jeddah",
+      "Year": 1975,
+      "Engine_Size": 6.948802920861215,
+      "Mileage": 20924
+    },
+    "expected_SAR": 31395.36328125
+  },
+  {
+    "input": {
+      "Make": "Daihatsu",
+      "Type": "Gran Max",
+      "Origin": "Unknown",
+      "Color": "Golden",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Tabouk",
+      "Year": 1982,
+      "Engine_Size": 5.869929031185974,
+      "Mileage": 522932
+    },
+    "expected_SAR": 12535.42578125
+  },
+  {
+    "input": {
+      "Make": "Great Wall",
+      "Type": "Power",
+      "Origin": "Other",
+      "Color": "Another Color",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Jeddah",
+      "Year": 1974,
+      "Engine_Size": 4.017647863064031,
+      "Mileage": 354757
+    },
+    "expected_SAR": 8931.9736328125
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "ASX",
+      "Origin": "Other",
+      "Color": "Blue",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Dammam",
+      "Year": 1977,
+      "Engine_Size": 1.7913960408385785,
+      "Mileage": 678179
+    },
+    "expected_SAR": 7282.32666015625
+  },
+  {
+    "input": {
+      "Make": "Volkswagen",
+      "Type": "CC",
+      "Origin": "Unknown",
+      "Color": "Golden",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Yanbu",
+      "Year": 1993,
+      "Engine_Size": 4.747333129974168,
+      "Mileage": 233570
+    },
+    "expected_SAR": 15009.548828125
+  },
+  {
+    "input": {
+      "Make": "Changan",
+      "Type": "CS95",
+      "Origin": "Gulf Arabic",
+      "Color": "Grey",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Najran",
+      "Year": 1969,
+      "Engine_Size": 3.019490324396698,
+      "Mileage": 265367
+    },
+    "expected_SAR": 7876.92529296875
+  },
+  {
+    "input": {
+      "Make": "Isuzu",
+      "Type": "Dyna",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Baha",
+      "Year": 2020,
+      "Engine_Size": 8.623993062143851,
+      "Mileage": 64733
+    },
+    "expected_SAR": 133737.453125
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H6",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Baha",
+      "Year": 1999,
+      "Engine_Size": 5.33891521841764,
+      "Mileage": 148864
+    },
+    "expected_SAR": 19789.884765625
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Hafar Al-Batin",
+      "Year": 2006,
+      "Engine_Size": null,
+      "Mileage": 334190
+    },
+    "expected_SAR": 65144.66796875
+  },
+  {
+    "input": {
+      "Make": "Kia",
+      "Type": "Carnival",
+      "Origin": "Other",
+      "Color": "Black",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Ahsa",
+      "Year": 2018,
+      "Engine_Size": 1.9652426995494912,
+      "Mileage": 806520
+    },
+    "expected_SAR": 43185.26953125
+  },
+  {
+    "input": {
+      "Make": "Mazda",
+      "Type": "CX3",
+      "Origin": "Other",
+      "Color": "Bronze",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Al-Medina",
+      "Year": 1989,
+      "Engine_Size": 2.962071784185677,
+      "Mileage": 639250
+    },
+    "expected_SAR": 10991.681640625
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H6",
+      "Origin": "Unknown",
+      "Color": "Navy",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jubail",
+      "Year": 1977,
+      "Engine_Size": 2.9583720124011634,
+      "Mileage": 145213
+    },
+    "expected_SAR": 9086.5380859375
+  },
+  {
+    "input": {
+      "Make": "Audi",
+      "Type": "A5",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Jeddah",
+      "Year": 1994,
+      "Engine_Size": 5.292544108616714,
+      "Mileage": 391163
+    },
+    "expected_SAR": 16498.310546875
+  },
+  {
+    "input": {
+      "Make": "INFINITI",
+      "Type": "M",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Baha",
+      "Year": 2018,
+      "Engine_Size": 2.30861502168088,
+      "Mileage": 499019
+    },
+    "expected_SAR": 38293.7890625
+  },
+  {
+    "input": {
+      "Make": "Volkswagen",
+      "Type": "CC",
+      "Origin": "Gulf Arabic",
+      "Color": "Bronze",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Al-Jouf",
+      "Year": 1982,
+      "Engine_Size": 5.865033695316733,
+      "Mileage": 418566
+    },
+    "expected_SAR": 11977.12890625
+  },
+  {
+    "input": {
+      "Make": "Suzuki",
+      "Type": "Vitara",
+      "Origin": "Other",
+      "Color": "Grey",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Sakaka",
+      "Year": 2010,
+      "Engine_Size": 6.932917061852122,
+      "Mileage": 421936
+    },
+    "expected_SAR": 16850.94921875
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Unknown",
+      "Color": "White",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Ahsa",
+      "Year": 1983,
+      "Engine_Size": 7.355656243967075,
+      "Mileage": 560476
+    },
+    "expected_SAR": 17374.6484375
+  },
+  {
+    "input": {
+      "Make": "BMW",
+      "Type": "The 7",
+      "Origin": "Saudi",
+      "Color": "Red",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Taef",
+      "Year": 2000,
+      "Engine_Size": 1.018470180693936,
+      "Mileage": 894032
+    },
+    "expected_SAR": 18617.892578125
+  },
+  {
+    "input": {
+      "Make": "Honda",
+      "Type": "CRV",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Sabya",
+      "Year": 1972,
+      "Engine_Size": 6.058262504241681,
+      "Mileage": 353695
+    },
+    "expected_SAR": 7836.12353515625
+  },
+  {
+    "input": {
+      "Make": "Chevrolet",
+      "Type": "Caprice Classic",
+      "Origin": "Saudi",
+      "Color": "Brown",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Jazan",
+      "Year": 1998,
+      "Engine_Size": 4.7822717820719856,
+      "Mileage": 855060
+    },
+    "expected_SAR": 11907.115234375
+  },
+  {
+    "input": {
+      "Make": "Lincoln",
+      "Type": "Town Car",
+      "Origin": "Other",
+      "Color": "Navy",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Yanbu",
+      "Year": 1965,
+      "Engine_Size": 4.5970615073814445,
+      "Mileage": 803250
+    },
+    "expected_SAR": 7000.3681640625
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Grand Marquis",
+      "Origin": "Other",
+      "Color": "Yellow",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Najran",
+      "Year": 2018,
+      "Engine_Size": 3.9306839084522904,
+      "Mileage": 664686
+    },
+    "expected_SAR": 46927.484375
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Marquis",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Khobar",
+      "Year": 2016,
+      "Engine_Size": 4.354407903422482,
+      "Mileage": 582400
+    },
+    "expected_SAR": 60243.89453125
+  },
+  {
+    "input": {
+      "Make": "Great Wall",
+      "Type": "Wingle",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Jouf",
+      "Year": 2002,
+      "Engine_Size": 6.244141906744418,
+      "Mileage": 596652
+    },
+    "expected_SAR": 5491.62841796875
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Flying Spur",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Medina",
+      "Year": 2013,
+      "Engine_Size": 2.9734430178091786,
+      "Mileage": 601097
+    },
+    "expected_SAR": 130788.375
+  },
+  {
+    "input": {
+      "Make": "Chrysler",
+      "Type": "C200",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Aseer",
+      "Year": 2016,
+      "Engine_Size": 2.6201792633934877,
+      "Mileage": 487917
+    },
+    "expected_SAR": 31967.09765625
+  },
+  {
+    "input": {
+      "Make": "MG",
+      "Type": "360",
+      "Origin": "Saudi",
+      "Color": "Red",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Riyadh",
+      "Year": 1999,
+      "Engine_Size": 3.5639292934241293,
+      "Mileage": 878518
+    },
+    "expected_SAR": 6212.72119140625
+  },
+  {
+    "input": {
+      "Make": "Iveco",
+      "Type": "Daily",
+      "Origin": "Other",
+      "Color": "Orange",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Hafar Al-Batin",
+      "Year": 2014,
+      "Engine_Size": 5.881819555465967,
+      "Mileage": 399604
+    },
+    "expected_SAR": 69265.0390625
+  },
+  {
+    "input": {
+      "Make": "Chrysler",
+      "Type": "SRT",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Jubail",
+      "Year": 2000,
+      "Engine_Size": 3.6728901356700447,
+      "Mileage": 219860
+    },
+    "expected_SAR": 27436.3046875
+  },
+  {
+    "input": {
+      "Make": "INFINITI",
+      "Type": "QX",
+      "Origin": "Unknown",
+      "Color": "Yellow",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Wadi Dawasir",
+      "Year": 2006,
+      "Engine_Size": 7.117337828495997,
+      "Mileage": 686355
+    },
+    "expected_SAR": 28754.392578125
+  },
+  {
+    "input": {
+      "Make": "Cadillac",
+      "Type": "Fleetwood",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Najran",
+      "Year": 1978,
+      "Engine_Size": 5.687690992768438,
+      "Mileage": 369043
+    },
+    "expected_SAR": 20348.1328125
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Expedition",
+      "Origin": "Gulf Arabic",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Khobar",
+      "Year": 1963,
+      "Engine_Size": 3.6890397482349897,
+      "Mileage": 717780
+    },
+    "expected_SAR": 6394.88818359375
+  },
+  {
+    "input": {
+      "Make": "Changan",
+      "Type": "CS35",
+      "Origin": "Gulf Arabic",
+      "Color": "Blue",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Al-Jouf",
+      "Year": 2021,
+      "Engine_Size": 2.5407265858472785,
+      "Mileage": 138652
+    },
+    "expected_SAR": 42995.28515625
+  },
+  {
+    "input": {
+      "Make": "Great Wall",
+      "Type": "Wingle",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Aseer",
+      "Year": 1967,
+      "Engine_Size": null,
+      "Mileage": 711685
+    },
+    "expected_SAR": 2269.981201171875
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "X40",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Jouf",
+      "Year": 1973,
+      "Engine_Size": 4.38796315743723,
+      "Mileage": 497011
+    },
+    "expected_SAR": 4931.447265625
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Saudi",
+      "Color": "Brown",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Abha",
+      "Year": 2021,
+      "Engine_Size": 5.1316752210851275,
+      "Mileage": 85770
+    },
+    "expected_SAR": 129565.8984375
+  },
+  {
+    "input": {
+      "Make": "\u0160koda",
+      "Type": "Fabia",
+      "Origin": "Saudi",
+      "Color": "Black",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 1988,
+      "Engine_Size": 1.4113532364554349,
+      "Mileage": 605071
+    },
+    "expected_SAR": 5739.814453125
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "Pajero",
+      "Origin": "Other",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Sakaka",
+      "Year": 1982,
+      "Engine_Size": 6.990566237336439,
+      "Mileage": 721270
+    },
+    "expected_SAR": 10747.138671875
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H6",
+      "Origin": "Other",
+      "Color": "Bronze",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Khobar",
+      "Year": 1969,
+      "Engine_Size": 2.228204176436911,
+      "Mileage": 480503
+    },
+    "expected_SAR": 8693.890625
+  },
+  {
+    "input": {
+      "Make": "Fiat",
+      "Type": "Other",
+      "Origin": "Saudi",
+      "Color": "Another Color",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Hail",
+      "Year": 1965,
+      "Engine_Size": 6.218060851726843,
+      "Mileage": 740832
+    },
+    "expected_SAR": 9014.794921875
+  },
+  {
+    "input": {
+      "Make": "Mitsubishi",
+      "Type": "Other",
+      "Origin": "Gulf Arabic",
+      "Color": "Another Color",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Aseer",
+      "Year": 1994,
+      "Engine_Size": 7.553599034351842,
+      "Mileage": 83571
+    },
+    "expected_SAR": 29148.619140625
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H2",
+      "Origin": "Saudi",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Riyadh",
+      "Year": 2007,
+      "Engine_Size": 4.717437102858637,
+      "Mileage": 331177
+    },
+    "expected_SAR": 31844.95703125
+  },
+  {
+    "input": {
+      "Make": "Isuzu",
+      "Type": "D-MAX",
+      "Origin": "Gulf Arabic",
+      "Color": "Oily",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Wadi Dawasir",
+      "Year": 1968,
+      "Engine_Size": 2.4103309201770413,
+      "Mileage": 157894
+    },
+    "expected_SAR": 7365.05322265625
+  },
+  {
+    "input": {
+      "Make": "Audi",
+      "Type": "S8",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Jouf",
+      "Year": 1989,
+      "Engine_Size": 4.143345413576592,
+      "Mileage": 787588
+    },
+    "expected_SAR": 11648.6943359375
+  },
+  {
+    "input": {
+      "Make": "Lincoln",
+      "Type": "MKX",
+      "Origin": "Unknown",
+      "Color": "Yellow",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Makkah",
+      "Year": 2001,
+      "Engine_Size": 3.3126686531055336,
+      "Mileage": 661279
+    },
+    "expected_SAR": 19421.92578125
+  },
+  {
+    "input": {
+      "Make": "Ashok",
+      "Type": "Leyland",
+      "Origin": "Saudi",
+      "Color": "Navy",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Qurayyat",
+      "Year": 1965,
+      "Engine_Size": 1.3956730971681255,
+      "Mileage": 541442
+    },
+    "expected_SAR": 10784.154296875
+  },
+  {
+    "input": {
+      "Make": "Geely",
+      "Type": "Azkarra",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Riyadh",
+      "Year": 1996,
+      "Engine_Size": 4.082955846856824,
+      "Mileage": 243700
+    },
+    "expected_SAR": 12871.8330078125
+  },
+  {
+    "input": {
+      "Make": "Peugeot",
+      "Type": "5008",
+      "Origin": "Saudi",
+      "Color": "Blue",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Najran",
+      "Year": 1967,
+      "Engine_Size": 1.008539720181978,
+      "Mileage": 191128
+    },
+    "expected_SAR": 5026.01220703125
+  },
+  {
+    "input": {
+      "Make": "Land Rover",
+      "Type": "Defender",
+      "Origin": "Unknown",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Taef",
+      "Year": 1991,
+      "Engine_Size": 8.48433555074124,
+      "Mileage": 53632
+    },
+    "expected_SAR": 24894.1171875
+  },
+  {
+    "input": {
+      "Make": "Hyundai",
+      "Type": "Sonata",
+      "Origin": "Gulf Arabic",
+      "Color": "Grey",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 1975,
+      "Engine_Size": 1.7932557647905147,
+      "Mileage": 186366
+    },
+    "expected_SAR": 10225.3134765625
+  },
+  {
+    "input": {
+      "Make": "Cadillac",
+      "Type": "CT-S",
+      "Origin": "Saudi",
+      "Color": "Blue",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Tabouk",
+      "Year": 1984,
+      "Engine_Size": 1.442163276009821,
+      "Mileage": 321697
+    },
+    "expected_SAR": 14896.1162109375
+  },
+  {
+    "input": {
+      "Make": "Foton",
+      "Type": "Mini Van",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Sabya",
+      "Year": 2017,
+      "Engine_Size": 1.7986484574143216,
+      "Mileage": 96752
+    },
+    "expected_SAR": 29016.734375
+  },
+  {
+    "input": {
+      "Make": "Rolls-Royce",
+      "Type": "Ghost",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Namas",
+      "Year": 2007,
+      "Engine_Size": 7.558470865904193,
+      "Mileage": 473502
+    },
+    "expected_SAR": 79724.9375
+  },
+  {
+    "input": {
+      "Make": "Chery",
+      "Type": "Tiggo",
+      "Origin": "Other",
+      "Color": "Another Color",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 2018,
+      "Engine_Size": 5.614887667980743,
+      "Mileage": 725591
+    },
+    "expected_SAR": 41686.8984375
+  },
+  {
+    "input": {
+      "Make": "Suzuki",
+      "Type": "D'max",
+      "Origin": "Unknown",
+      "Color": "Yellow",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Jeddah",
+      "Year": 1985,
+      "Engine_Size": 4.180200196439944,
+      "Mileage": 526319
+    },
+    "expected_SAR": 6097.205078125
+  },
+  {
+    "input": {
+      "Make": "Volvo",
+      "Type": "FH",
+      "Origin": "Gulf Arabic",
+      "Color": "Oily",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Yanbu",
+      "Year": 2013,
+      "Engine_Size": 5.714649329019808,
+      "Mileage": 322870
+    },
+    "expected_SAR": 183530.21875
+  },
+  {
+    "input": {
+      "Make": "MG",
+      "Type": "RX8",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Wadi Dawasir",
+      "Year": 1986,
+      "Engine_Size": 3.6340996767821565,
+      "Mileage": 405997
+    },
+    "expected_SAR": 7333.5654296875
+  },
+  {
+    "input": {
+      "Make": "Toyota",
+      "Type": "Hilux",
+      "Origin": "Saudi",
+      "Color": "Golden",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Dammam",
+      "Year": 1982,
+      "Engine_Size": 3.765846446101061,
+      "Mileage": 340796
+    },
+    "expected_SAR": 23292.22265625
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Other",
+      "Color": "Blue",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Hafar Al-Batin",
+      "Year": 1975,
+      "Engine_Size": null,
+      "Mileage": 680010
+    },
+    "expected_SAR": 8086.43505859375
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Makkah",
+      "Year": 2002,
+      "Engine_Size": 1.420607922584443,
+      "Mileage": 850973
+    },
+    "expected_SAR": 12480.12109375
+  },
+  {
+    "input": {
+      "Make": "Pontiac",
+      "Type": "Bonneville",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Abha",
+      "Year": 1965,
+      "Engine_Size": 6.443350445359376,
+      "Mileage": 506445
+    },
+    "expected_SAR": 13646.5927734375
+  },
+  {
+    "input": {
+      "Make": "BYD",
+      "Type": "F3",
+      "Origin": "Other",
+      "Color": "Red",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Jeddah",
+      "Year": 1990,
+      "Engine_Size": 1.0437848706770199,
+      "Mileage": 708006
+    },
+    "expected_SAR": 6156.796875
+  },
+  {
+    "input": {
+      "Make": "Toyota",
+      "Type": "Aurion",
+      "Origin": "Unknown",
+      "Color": "White",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Khobar",
+      "Year": 1972,
+      "Engine_Size": 7.199263227050624,
+      "Mileage": 446982
+    },
+    "expected_SAR": 11371.072265625
+  },
+  {
+    "input": {
+      "Make": "Ferrari",
+      "Type": "GTB 599 Fiorano",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Sabya",
+      "Year": 1974,
+      "Engine_Size": 5.754181554412639,
+      "Mileage": 790345
+    },
+    "expected_SAR": 12637.6181640625
+  },
+  {
+    "input": {
+      "Make": "Porsche",
+      "Type": "Cayenne Turbo GTS",
+      "Origin": "Other",
+      "Color": "Black",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Jeddah",
+      "Year": 1996,
+      "Engine_Size": 8.857154370542755,
+      "Mileage": 546530
+    },
+    "expected_SAR": 15082.6328125
+  },
+  {
+    "input": {
+      "Make": "Subaru",
+      "Type": "Forester",
+      "Origin": "Unknown",
+      "Color": "Golden",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Jouf",
+      "Year": 2009,
+      "Engine_Size": 7.701734865496329,
+      "Mileage": 256029
+    },
+    "expected_SAR": 17490.798828125
+  },
+  {
+    "input": {
+      "Make": "Maserati",
+      "Type": "Levante",
+      "Origin": "Saudi",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Jubail",
+      "Year": 2003,
+      "Engine_Size": 2.307133601195636,
+      "Mileage": 601531
+    },
+    "expected_SAR": 26909.95703125
+  },
+  {
+    "input": {
+      "Make": "Hyundai",
+      "Type": "Kona",
+      "Origin": "Other",
+      "Color": "Red",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Khobar",
+      "Year": 1993,
+      "Engine_Size": 2.714611222839893,
+      "Mileage": 125747
+    },
+    "expected_SAR": 25050.208984375
+  },
+  {
+    "input": {
+      "Make": "Jeep",
+      "Type": "Cherokee",
+      "Origin": "Other",
+      "Color": "Golden",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Wadi Dawasir",
+      "Year": 2010,
+      "Engine_Size": 8.795336984870772,
+      "Mileage": 72754
+    },
+    "expected_SAR": 85644.7578125
+  },
+  {
+    "input": {
+      "Make": "Great Wall",
+      "Type": "Power",
+      "Origin": "Saudi",
+      "Color": "Yellow",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Dammam",
+      "Year": 1988,
+      "Engine_Size": 1.2871910880588713,
+      "Mileage": 481187
+    },
+    "expected_SAR": 15008.017578125
+  },
+  {
+    "input": {
+      "Make": "Geely",
+      "Type": "Emgrand",
+      "Origin": "Other",
+      "Color": "Yellow",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Qurayyat",
+      "Year": 2015,
+      "Engine_Size": 1.3609179656742283,
+      "Mileage": 842293
+    },
+    "expected_SAR": 28151.69921875
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Van",
+      "Origin": "Unknown",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Abha",
+      "Year": 1972,
+      "Engine_Size": 5.279185223806964,
+      "Mileage": 824179
+    },
+    "expected_SAR": 9347.935546875
+  },
+  {
+    "input": {
+      "Make": "Renault",
+      "Type": "Dokker",
+      "Origin": "Saudi",
+      "Color": "Golden",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Ahsa",
+      "Year": 1981,
+      "Engine_Size": 2.5149079333828306,
+      "Mileage": 257514
+    },
+    "expected_SAR": 9378.84375
+  },
+  {
+    "input": {
+      "Make": "Volvo",
+      "Type": "XC90",
+      "Origin": "Unknown",
+      "Color": "Blue",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Jouf",
+      "Year": 2011,
+      "Engine_Size": 8.807180322943172,
+      "Mileage": 757955
+    },
+    "expected_SAR": 25216.392578125
+  },
+  {
+    "input": {
+      "Make": "Geely",
+      "Type": "EC8",
+      "Origin": "Saudi",
+      "Color": "Black",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Jubail",
+      "Year": 2015,
+      "Engine_Size": 8.77443054917369,
+      "Mileage": 634384
+    },
+    "expected_SAR": 13142.19921875
+  },
+  {
+    "input": {
+      "Make": "Jaguar",
+      "Type": "X Type",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Aseer",
+      "Year": 1986,
+      "Engine_Size": 1.7180258820095622,
+      "Mileage": 69785
+    },
+    "expected_SAR": 13807.361328125
+  },
+  {
+    "input": {
+      "Make": "Jeep",
+      "Type": "Cherokee",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Makkah",
+      "Year": 1972,
+      "Engine_Size": 2.6465583441040605,
+      "Mileage": 878165
+    },
+    "expected_SAR": 5537.8232421875
+  },
+  {
+    "input": {
+      "Make": "Audi",
+      "Type": "S8",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Tabouk",
+      "Year": 1977,
+      "Engine_Size": 1.392941150000321,
+      "Mileage": 138326
+    },
+    "expected_SAR": 17697.6953125
+  },
+  {
+    "input": {
+      "Make": "Toyota",
+      "Type": "Ciocca",
+      "Origin": "Gulf Arabic",
+      "Color": "Blue",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Taef",
+      "Year": 1999,
+      "Engine_Size": 2.614938012876329,
+      "Mileage": 720545
+    },
+    "expected_SAR": 19893.357421875
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Saudi",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Jouf",
+      "Year": 1968,
+      "Engine_Size": 2.8074316633342598,
+      "Mileage": 394114
+    },
+    "expected_SAR": 5037.771484375
+  },
+  {
+    "input": {
+      "Make": "GMC",
+      "Type": "Savana",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Jouf",
+      "Year": 1974,
+      "Engine_Size": 3.565872951627613,
+      "Mileage": 587907
+    },
+    "expected_SAR": 10255.1611328125
+  },
+  {
+    "input": {
+      "Make": "Chrysler",
+      "Type": "Town and Country",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Qurayyat",
+      "Year": 2017,
+      "Engine_Size": 2.5032286322918136,
+      "Mileage": 96670
+    },
+    "expected_SAR": 64883.8828125
+  },
+  {
+    "input": {
+      "Make": "Chevrolet",
+      "Type": "Impala",
+      "Origin": "Other",
+      "Color": "Grey",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Wadi Dawasir",
+      "Year": 2021,
+      "Engine_Size": 4.890244901364655,
+      "Mileage": 430204
+    },
+    "expected_SAR": 82295.4140625
+  },
+  {
+    "input": {
+      "Make": "Suzuki",
+      "Type": "Grand Vitara",
+      "Origin": "Unknown",
+      "Color": "Black",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Arar",
+      "Year": 1966,
+      "Engine_Size": null,
+      "Mileage": 422158
+    },
+    "expected_SAR": 4286.60009765625
+  },
+  {
+    "input": {
+      "Make": "Lifan",
+      "Type": "LF X60",
+      "Origin": "Unknown",
+      "Color": "Brown",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Sabya",
+      "Year": 2001,
+      "Engine_Size": 7.254056380591561,
+      "Mileage": 385410
+    },
+    "expected_SAR": 13107.0126953125
+  },
+  {
+    "input": {
+      "Make": "Peugeot",
+      "Type": "307",
+      "Origin": "Saudi",
+      "Color": "Blue",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Besha",
+      "Year": 2001,
+      "Engine_Size": 6.3748335089125385,
+      "Mileage": 864532
+    },
+    "expected_SAR": 7962.1669921875
+  },
+  {
+    "input": {
+      "Make": "Maserati",
+      "Type": "Gamble",
+      "Origin": "Saudi",
+      "Color": "Green",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jeddah",
+      "Year": 1990,
+      "Engine_Size": 2.7239611345016037,
+      "Mileage": 670709
+    },
+    "expected_SAR": 11368.166015625
+  },
+  {
+    "input": {
+      "Make": "Mercedes",
+      "Type": "R",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Al-Jouf",
+      "Year": 2015,
+      "Engine_Size": 3.1806919793271335,
+      "Mileage": 99741
+    },
+    "expected_SAR": 55028.49609375
+  },
+  {
+    "input": {
+      "Make": "Bentley",
+      "Type": "Bentayga",
+      "Origin": "Unknown",
+      "Color": "Blue",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Aseer",
+      "Year": 2014,
+      "Engine_Size": 7.0843681818389355,
+      "Mileage": 637371
+    },
+    "expected_SAR": 181608.5625
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Gulf Arabic",
+      "Color": "Red",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Sabya",
+      "Year": 1979,
+      "Engine_Size": 3.466665631622754,
+      "Mileage": 114636
+    },
+    "expected_SAR": 13047.5068359375
+  },
+  {
+    "input": {
+      "Make": "Chery",
+      "Type": "Tiggo",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Hail",
+      "Year": 2008,
+      "Engine_Size": 6.983921031619575,
+      "Mileage": 733584
+    },
+    "expected_SAR": 28738.875
+  },
+  {
+    "input": {
+      "Make": "INFINITI",
+      "Type": "M",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Dammam",
+      "Year": 1973,
+      "Engine_Size": 4.739876315428575,
+      "Mileage": 352915
+    },
+    "expected_SAR": 9445.94921875
+  },
+  {
+    "input": {
+      "Make": "Mazda",
+      "Type": "6",
+      "Origin": "Unknown",
+      "Color": "Red",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Aseer",
+      "Year": 1988,
+      "Engine_Size": 3.423717030698416,
+      "Mileage": 332409
+    },
+    "expected_SAR": 15985.5107421875
+  },
+  {
+    "input": {
+      "Make": "Changan",
+      "Type": "CS85",
+      "Origin": "Gulf Arabic",
+      "Color": "Navy",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Dammam",
+      "Year": 2000,
+      "Engine_Size": 7.937378212853648,
+      "Mileage": 898947
+    },
+    "expected_SAR": 19889.71484375
+  },
+  {
+    "input": {
+      "Make": "Hyundai",
+      "Type": "Genesis",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Sabya",
+      "Year": 1968,
+      "Engine_Size": 1.1264444435210708,
+      "Mileage": 429533
+    },
+    "expected_SAR": 6285.3310546875
+  },
+  {
+    "input": {
+      "Make": "Hyundai",
+      "Type": "Palisade",
+      "Origin": "Other",
+      "Color": "Grey",
+      "Options": "Semi Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Riyadh",
+      "Year": 2012,
+      "Engine_Size": 1.8692568260980993,
+      "Mileage": 202737
+    },
+    "expected_SAR": 30600.169921875
+  },
+  {
+    "input": {
+      "Make": "Classic",
+      "Type": "Cadillac",
+      "Origin": "Gulf Arabic",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Tabouk",
+      "Year": 1981,
+      "Engine_Size": 4.213293072075011,
+      "Mileage": 241350
+    },
+    "expected_SAR": 17536.263671875
+  },
+  {
+    "input": {
+      "Make": "Rolls-Royce",
+      "Type": "Ghost",
+      "Origin": "Saudi",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Yanbu",
+      "Year": 1980,
+      "Engine_Size": 2.35839979018166,
+      "Mileage": 175747
+    },
+    "expected_SAR": 17092.88671875
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Grand Marquis",
+      "Origin": "Saudi",
+      "Color": "Yellow",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Sakaka",
+      "Year": 1974,
+      "Engine_Size": 2.4036979726327026,
+      "Mileage": 730808
+    },
+    "expected_SAR": 8424.2236328125
+  },
+  {
+    "input": {
+      "Make": "MINI",
+      "Type": "Countryman",
+      "Origin": "Other",
+      "Color": "White",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 2010,
+      "Engine_Size": 2.88205110732516,
+      "Mileage": 248659
+    },
+    "expected_SAR": 57769.87890625
+  },
+  {
+    "input": {
+      "Make": "GMC",
+      "Type": "Suburban",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Hail",
+      "Year": 2008,
+      "Engine_Size": 7.174794745833242,
+      "Mileage": 340548
+    },
+    "expected_SAR": 28361.033203125
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "T77",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Khobar",
+      "Year": 2021,
+      "Engine_Size": 1.3091544786150768,
+      "Mileage": 187277
+    },
+    "expected_SAR": 52692.96875
+  },
+  {
+    "input": {
+      "Make": "Rolls-Royce",
+      "Type": "Camargue",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Hafar Al-Batin",
+      "Year": 1985,
+      "Engine_Size": 2.510691363805112,
+      "Mileage": 176027
+    },
+    "expected_SAR": 47985.3671875
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Montero2",
+      "Origin": "Other",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Jubail",
+      "Year": 2003,
+      "Engine_Size": 8.863897372287255,
+      "Mileage": 370718
+    },
+    "expected_SAR": 13034.55859375
+  },
+  {
+    "input": {
+      "Make": "Lincoln",
+      "Type": "Continental GT",
+      "Origin": "Gulf Arabic",
+      "Color": "White",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Qurayyat",
+      "Year": 1969,
+      "Engine_Size": 4.745851245548672,
+      "Mileage": 180586
+    },
+    "expected_SAR": 22810.77734375
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Montero2",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Namas",
+      "Year": 2016,
+      "Engine_Size": 7.421764842306925,
+      "Mileage": 239501
+    },
+    "expected_SAR": 64687.40625
+  },
+  {
+    "input": {
+      "Make": "Land Rover",
+      "Type": "LR2",
+      "Origin": "Gulf Arabic",
+      "Color": "Bronze",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Automatic",
+      "Region": "Wadi Dawasir",
+      "Year": 1976,
+      "Engine_Size": 7.773368404065948,
+      "Mileage": 359336
+    },
+    "expected_SAR": 11680.8681640625
+  },
+  {
+    "input": {
+      "Make": "Great Wall",
+      "Type": "Wingle",
+      "Origin": "Gulf Arabic",
+      "Color": "Black",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Hail",
+      "Year": 1975,
+      "Engine_Size": 8.339164714129137,
+      "Mileage": 765912
+    },
+    "expected_SAR": 4747.77978515625
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "T77",
+      "Origin": "Gulf Arabic",
+      "Color": "Bronze",
+      "Options": "Standard",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Tabouk",
+      "Year": 1999,
+      "Engine_Size": null,
+      "Mileage": 115551
+    },
+    "expected_SAR": 33931.15625
+  },
+  {
+    "input": {
+      "Make": "Foton",
+      "Type": "Mini Van",
+      "Origin": "Unknown",
+      "Color": "Blue",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Yanbu",
+      "Year": 2014,
+      "Engine_Size": 5.219661040580472,
+      "Mileage": 670319
+    },
+    "expected_SAR": 40617.40625
+  },
+  {
+    "input": {
+      "Make": "Hummer",
+      "Type": "H-2",
+      "Origin": "Unknown",
+      "Color": "Blue",
+      "Options": "Standard",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Hail",
+      "Year": 1977,
+      "Engine_Size": 5.022999495842826,
+      "Mileage": 454799
+    },
+    "expected_SAR": 13536.1513671875
+  },
+  {
+    "input": {
+      "Make": "Isuzu",
+      "Type": "Dyna",
+      "Origin": "Unknown",
+      "Color": "Golden",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Taef",
+      "Year": 2006,
+      "Engine_Size": 6.423774820360357,
+      "Mileage": 470829
+    },
+    "expected_SAR": 30982.5078125
+  },
+  {
+    "input": {
+      "Make": "FAW",
+      "Type": "X40",
+      "Origin": "Gulf Arabic",
+      "Color": "Golden",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Abha",
+      "Year": 2016,
+      "Engine_Size": 8.873482119583997,
+      "Mileage": 316910
+    },
+    "expected_SAR": 48395.2265625
+  },
+  {
+    "input": {
+      "Make": "GMC",
+      "Type": "Sierra",
+      "Origin": "Saudi",
+      "Color": "Grey",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Baha",
+      "Year": 2014,
+      "Engine_Size": 3.2724104842121235,
+      "Mileage": 709035
+    },
+    "expected_SAR": 37011.765625
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H2",
+      "Origin": "Other",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Sabya",
+      "Year": 2008,
+      "Engine_Size": 3.6948523506661495,
+      "Mileage": 545766
+    },
+    "expected_SAR": 11130.3857421875
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Vego",
+      "Origin": "Unknown",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Al-Namas",
+      "Year": 1996,
+      "Engine_Size": 4.964840625609145,
+      "Mileage": 49783
+    },
+    "expected_SAR": 22760.40625
+  },
+  {
+    "input": {
+      "Make": "Mazda",
+      "Type": "6",
+      "Origin": "Other",
+      "Color": "Silver",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Sakaka",
+      "Year": 2018,
+      "Engine_Size": 1.407045876360117,
+      "Mileage": 674760
+    },
+    "expected_SAR": 58068.265625
+  },
+  {
+    "input": {
+      "Make": "JAC",
+      "Type": "Dyna",
+      "Origin": "Saudi",
+      "Color": "Silver",
+      "Options": "Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Tabouk",
+      "Year": 1976,
+      "Engine_Size": 5.2503420385488395,
+      "Mileage": 701365
+    },
+    "expected_SAR": 8898.09765625
+  },
+  {
+    "input": {
+      "Make": "Other",
+      "Type": "Other",
+      "Origin": "Unknown",
+      "Color": "Bronze",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Wadi Dawasir",
+      "Year": 2004,
+      "Engine_Size": 6.084482832081479,
+      "Mileage": 669621
+    },
+    "expected_SAR": 17761.357421875
+  },
+  {
+    "input": {
+      "Make": "Suzuki",
+      "Type": "D'max",
+      "Origin": "Gulf Arabic",
+      "Color": "Grey",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Najran",
+      "Year": 2015,
+      "Engine_Size": 7.494018969754121,
+      "Mileage": 314672
+    },
+    "expected_SAR": 12959.984375
+  },
+  {
+    "input": {
+      "Make": "Classic",
+      "Type": "Mini Cooper",
+      "Origin": "Saudi",
+      "Color": "Black",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Al-Medina",
+      "Year": 2016,
+      "Engine_Size": 3.657304381627613,
+      "Mileage": 152304
+    },
+    "expected_SAR": 91890.3203125
+  },
+  {
+    "input": {
+      "Make": "Ford",
+      "Type": "Echo Sport",
+      "Origin": "Gulf Arabic",
+      "Color": "Black",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Al-Ahsa",
+      "Year": 1967,
+      "Engine_Size": 2.060336647611309,
+      "Mileage": 744546
+    },
+    "expected_SAR": 6169.5712890625
+  },
+  {
+    "input": {
+      "Make": "\u0160koda",
+      "Type": "Superb",
+      "Origin": "Saudi",
+      "Color": "Black",
+      "Options": "Unknown",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Hail",
+      "Year": 2000,
+      "Engine_Size": 5.177000743225207,
+      "Mileage": 641503
+    },
+    "expected_SAR": 12792.0634765625
+  },
+  {
+    "input": {
+      "Make": "HAVAL",
+      "Type": "H2",
+      "Origin": "Saudi",
+      "Color": "Golden",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Medina",
+      "Year": 1978,
+      "Engine_Size": 2.2282523706963797,
+      "Mileage": 221792
+    },
+    "expected_SAR": 11998.6806640625
+  },
+  {
+    "input": {
+      "Make": "Nissan",
+      "Type": "X-Terra",
+      "Origin": "Unknown",
+      "Color": "Orange",
+      "Options": "Semi Full",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Unknown",
+      "Region": "Najran",
+      "Year": 1968,
+      "Engine_Size": 7.1201952414243435,
+      "Mileage": 276968
+    },
+    "expected_SAR": 11511.763671875
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Montero2",
+      "Origin": "Other",
+      "Color": "Orange",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Aseer",
+      "Year": 1980,
+      "Engine_Size": 5.4342846858114235,
+      "Mileage": 559714
+    },
+    "expected_SAR": 9852.9833984375
+  },
+  {
+    "input": {
+      "Make": "Jeep",
+      "Type": "Liberty",
+      "Origin": "Saudi",
+      "Color": "Blue",
+      "Options": "Standard",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Besha",
+      "Year": 2002,
+      "Engine_Size": 6.460704977735065,
+      "Mileage": 66756
+    },
+    "expected_SAR": 26315.28515625
+  },
+  {
+    "input": {
+      "Make": "Mercury",
+      "Type": "Grand Marquis",
+      "Origin": "Gulf Arabic",
+      "Color": "Green",
+      "Options": "Semi Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Unknown",
+      "Region": "Arar",
+      "Year": 2006,
+      "Engine_Size": 2.8964966158773056,
+      "Mileage": 746792
+    },
+    "expected_SAR": 13536.796875
+  },
+  {
+    "input": {
+      "Make": "Hummer",
+      "Type": "H-2",
+      "Origin": "Saudi",
+      "Color": "Another Color",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Manual",
+      "Region": "Jubail",
+      "Year": 1999,
+      "Engine_Size": 8.423764865326593,
+      "Mileage": 442682
+    },
+    "expected_SAR": 20689.78515625
+  },
+  {
+    "input": {
+      "Make": "Volkswagen",
+      "Type": "Golf",
+      "Origin": "Saudi",
+      "Color": "Oily",
+      "Options": "Unknown",
+      "Fuel_Type": "Hybrid",
+      "Gear_Type": "Automatic",
+      "Region": "Al-Ahsa",
+      "Year": 1991,
+      "Engine_Size": 8.373479873900564,
+      "Mileage": 444207
+    },
+    "expected_SAR": 9439.8701171875
+  },
+  {
+    "input": {
+      "Make": "Iveco",
+      "Type": "Daily",
+      "Origin": "Other",
+      "Color": "Yellow",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Manual",
+      "Region": "Khobar",
+      "Year": 1976,
+      "Engine_Size": 1.761500306695793,
+      "Mileage": 611
+    },
+    "expected_SAR": 14148.1962890625
+  },
+  {
+    "input": {
+      "Make": "Chrysler",
+      "Type": "300",
+      "Origin": "Other",
+      "Color": "Golden",
+      "Options": "Unknown",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Unknown",
+      "Region": "Qurayyat",
+      "Year": 1996,
+      "Engine_Size": 2.234265003307808,
+      "Mileage": 846975
+    },
+    "expected_SAR": 10447.49609375
+  },
+  {
+    "input": {
+      "Make": "Volvo",
+      "Type": "FH",
+      "Origin": "Other",
+      "Color": "Oily",
+      "Options": "Full",
+      "Fuel_Type": "Diesel",
+      "Gear_Type": "Manual",
+      "Region": "Najran",
+      "Year": 2007,
+      "Engine_Size": 2.8454330026228627,
+      "Mileage": 815222
+    },
+    "expected_SAR": 38123.0
+  }
+]

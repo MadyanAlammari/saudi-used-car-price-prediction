@@ -1,0 +1,8 @@
+{
+  "fixtures": 251,
+  "maximum_absolute_difference_SAR": 0.10204762677312829,
+  "relative_tolerance": 0.00001,
+  "absolute_tolerance_SAR": 1,
+  "validation_cases_passed": 5,
+  "meaning": "Software prediction parity on fictional inputs, not a new generalization evaluation."
+}
